@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
 const LINE =
-  `Sorry I missed the meeting — I was trapped in a pre-meeting about the meeting, and it ran over.`;
+  `Sorry I missed the meeting — I was stuck in a pre-meeting about the meeting, and the pre-meeting ran over.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
