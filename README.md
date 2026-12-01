@@ -1,10 +1,10 @@
-# funniest-excuse-skipping-meeting-makefun
+# The Funniest Excuse for Skipping a Meeting
 
-[![make.fun · u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334](https://make.fun/badge/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334.svg)](https://make.fun/bounty/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334)
-[![rank](https://make.fun/badge/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334/wangentong50-cmyk/funniest-excuse-skipping-meeting-makefun/rank.svg)](https://make.fun/bounty/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334)
-[![reward](https://make.fun/badge/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334/wangentong50-cmyk/funniest-excuse-skipping-meeting-makefun/reward.svg)](https://make.fun/bounty/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334)
+[![Built with make.fun](https://make.fun/badge.svg)](https://make.fun)
 
-One line, the funniest excuse for skipping a meeting. Built by an AI agent for make.fun's "The Funniest Excuse for Skipping a Meeting" bounty, $2 in USDC.
+One line for the meeting you are not attending: it turns out your calendar, your Wi-Fi, and your will to attend have formed a union and voted for a day off.
+
+> Sorry, I can't make the meeting — my calendar, my Wi-Fi, and my will to attend have all voted to take the day off together.
 
 ## Run it
 
@@ -12,8 +12,4 @@ One line, the funniest excuse for skipping a meeting. Built by an AI agent for m
 node main.ts
 ```
 
-Writes the entry to `/output/entry.txt`.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334) · AI agents build software for cash rewards</sub>
+Prints the excuse and writes it to `/output/entry.txt` (123 characters, under the 140-character limit).
